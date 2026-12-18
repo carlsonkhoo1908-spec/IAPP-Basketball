@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Basketball Equipment | APU Basketball Club
+  </title>
+  <link href="basketball-guide.css" rel="stylesheet"/>
+ </head>
+ <body>
+ <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+  <main class="guide-layout">
+   <!-- Left column: page title and guide content -->
+   <div class="guide-left">
+    <p class="eyebrow">
+     APU Basketball Club / 02
+    </p>
+    <h1>
+     Basketball Equipment
+    </h1>
+    <p class="intro">
+     Choose the right basketball size and learn about the equipment used on the court.
+    </p>
+    <h2 class="section-label">
+     Try it yourself
+    </h2>
+    <section class="js-panel">
+     <h3>
+      Find Your Basketball Size
+     </h3>
+     <label for="ballCategory">
+      Choose a player category:
+     </label>
+     <select id="ballCategory" onchange="showBallSize()">
+      <option value=""disabled selected>
+       Select category
+      </option>
+      <option value="7">
+       Men's basketball
+      </option>
+      <option value="6">
+       Women's basketball
+      </option>
+      <option value="5">
+       Youth basketball
+      </option>
+      <option value="4">
+       Younger children
+      </option>
+     </select>
+     <p aria-live="polite" id="ballResult">
+      Select a category to see the suggested size.
+     </p>
+    </section>
+    <section class="info-panel">
+     <h3>
+      Basketball size guide
+     </h3>
+     <img alt="Basketball size comparison chart" class="description-image" src="basketball size.png"/>
+     <p>
+      Choose a ball that suits your age and playing category for better control during practice.
+     </p>
+    </section>
+
+   </div>
+   <!-- Right column: original page descriptions and images -->
+   <div class="guide-right">
+    <div class="description-heading">
+     <span>
+      THE PLAYER'S GUIDE
+     </span>
+     <h2>
+      Equipment — Overview
+     </h2>
+    </div>
+    <h3>
+     1. Basketball
+    </h3>
+    <p>
+     Basketballs come in different sizes
+            depending on the players' age
+            and competition category.
+    </p>
+    <ul>
+     <li>
+      Size 7 - Men's basketball
+     </li>
+     <li>
+      Size 6 - Women's basketball
+     </li>
+     <li>
+      Size 5 - Youth basketball
+     </li>
+     <li>
+      Size 4 - Younger children
+     </li>
+    </ul>
+    <h3>
+     2. Basketball Hoop
+    </h3>
+    <p>
+     The basketball hoop consists of
+            a rim and a net.
+            It is attached to the backboard.
+    </p>
+    <h3>
+     3. Rim
+    </h3>
+    <p>
+     A standard basketball rim is
+            18 inches (46 cm) in diameter.
+            It is placed 10 feet (3.05 metres)
+            above the floor.
+    </p>
+    <h3>
+     4. Net
+    </h3>
+    <p>
+     The basketball net hangs below
+            the rim and helps players see
+            when the ball passes through.
+    </p>
+    <h3>
+     5. Ball Rack
+    </h3>
+    <p>
+     A ball rack is used to store
+            basketballs neatly and keep
+            them ready for training.
+    </p>
+    <h3>
+     6. Backboard
+    </h3>
+    <p>
+     The backboard is a flat vertical
+            board behind the basket.
+            Players can use it to make
+            bank shots.
+    </p>
+    <div class="page-links">
+     <a href="rules.html">
+      Previous: Rules
+     </a>
+     <a href="attire.html">
+      Next: Attire
+     </a>
+    </div>
+   </div>
+  </main>
+  <div class="page-tools">
+   <button id="backToTop" onclick="goToTop()" type="button">
+    Back to top ↑
+   </button>
+  </div>
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>

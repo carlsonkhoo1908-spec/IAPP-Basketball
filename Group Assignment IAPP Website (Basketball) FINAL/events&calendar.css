@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+/* --- Global & Body Styles (Matches register.css) --- */
+body {
+    background-color: #131515;
+    color: white;
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+/* 1. Make the parent <li> the anchor for the dropdown */
+.dropdown {
+    position: relative;
+}
+
+/* 2. Hide the dropdown menu by default */
+.dropdown-content {
+    display: none;
+    position :absolute;
+    background-color: #2a2d2e;
+    min-width: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius:  8px;
+    box-shadow: 0 8px 16px 0px rgba(237, 97, 4, 0.893);
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+/* Style the links inside the dropdown */
+.dropdown-content a {
+  font-size:small;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #888888;
+}
+
+/* 3. SHOW the dropdown when hovering over the parent */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* --- Navigation Bar (Matches register.css) --- */
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 50px;
+    border-bottom: 1px solid #2a2d2e;
+    margin: 0;
+}
+
+/* Navigation bar */
+
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 18px 5%;
+    border-bottom: 1px solid #34393a;
+    position: relative;
+    z-index: 5;
+}
+
+.site-nav a,
+.dropdown-toggle {
+    color: #f5f6f4;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.nav-centre {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+.home-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-link img {
+    width: 55px;
+    height: auto;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-link:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.6);
+}
+
+.home-link:hover {
+    color: #FF6B35;
+}
+
+.site-nav a:hover,
+.dropdown-toggle:hover {
+    color: #ff5b00;
+}
+
+.register-link {
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 6px 17px;
+}
+
+.register-link:hover {
+    border-color: #FF6B35;
+}
+
+
+/* Navigation dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    background: none;
+    border: none;
+    padding: 9px 0;
+    cursor: pointer;
+}
+
+.dropdown-toggle span {
+    margin-left: 4px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1e1e1e;
+    min-width: 210px;
+    border: 1px solid #2a2d2e;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a.active {
+    background-color: #2a2d2e;
+    color: #FF6B35;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* --- Main Two-Column Grid (Matches register.css) --- */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    column-gap: 40px;
+    padding: 50px;
+    align-items: start;
+}
+
+main h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin: 0 0 25px 0;
+    font-family: 'Alfa Slab One', 'Rockwell', serif;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 0 0 15px 0;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.8px;
+}
+
+/* --- Left Column: Event Cards --- */
+.events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.event-card {
+    background-color: #222526;
+    border: 1.5px solid #FF5B00;
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.event-card:hover,
+.event-card.highlight {
+    background-color: #2a2d2e;
+    box-shadow: 0 0 8px rgba(237, 97, 4, 0.893);
+}
+
+.event-details h2 {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.event-meta {
+    font-size: 14px;
+    color: #FF5B00;
+    font-weight: 500;
+    margin: 0 0 8px 0;
+}
+
+.event-desc {
+    color: lightgray;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.event-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    min-width: 130px;
+}
+
+.event-location {
+    font-size: 14px;
+    color: lightgray;
+}
+
+/* Matches #submit-button from register.css */
+.register-btn {
+    background-color: #FF5B00;
+    color: #131515;
+    text-decoration: none;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.8px;
+    font-weight: bold;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.register-btn:hover {
+    background-color: #FF5B00;
+}
+
+/* --- Right Column: Calendar Box (Styled like form in register.css) --- */
+.calendar-box {
+    background-color: #222526;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1.5px solid #FF5B00;
+}
+
+.calendar-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #2a2d2e;
+}
+
+.calendar-controls h3 {
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.8px;
+    margin: 0;
+}
+
+.month-btn {
+    background-color: #2a2d2e;
+    border: 1px solid #FF5B00;
+    color: #FF5B00;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.month-btn:hover {
+    background-color: #FF5B00;
+    color: #131515;
+}
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+}
+
+.calendar-weekdays {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.calendar-grid {
+    row-gap: 12px;
+}
+
+.day-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 46px;
+    cursor: pointer;
+}
+
+.day-number {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.day-cell:hover .day-number {
+    background-color: #2a2d2e;
+}
+
+/* Highlighted Today Date */
+.day-cell.today .day-number {
+    background-color: #FF5B00;
+    color: #131515;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.today-label {
+    font-size: 10px;
+    color: #FF5B00;
+    margin-top: 3px;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+/* Circle outline for dates with events */
+.day-cell.event-circle .day-number {
+    border: 1.5px solid #FF5B00;
+}
+
+/* Small orange dot under event dates */
+.event-dot {
+    width: 5px;
+    height: 5px;
+    background-color: #FF5B00;
+    border-radius: 50%;
+    margin-top: 3px;
+}
+
+/* Short text tag under event dates */
+.event-tag {
+    font-size: 9px;
+    font-weight: bold;
+    color: #FF5B00;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-top: 2px;
+    line-height: 1.1;
+    text-align: center;
+    max-width: 55px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* --- Footer (Matches register.css) --- */
+footer {
+    border-top: #2a2d2e 1px solid;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: lightgray;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.8px;
+}
+
+.hashtags {
+    display: flex;
+    gap: 10px;
+}
+
+.hashtags span {
+    border: 1px solid lightgray;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: white;
+}
+
+/* --- Mobile Responsiveness (Matches register.css) --- */
+@media (max-width: 768px) {
+    body {
+        border-width: 15px;
+    }
+    main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 20px;
+    }
+    main h1 {
+        font-size: 36px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+}

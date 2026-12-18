@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | APU Basketball Club</title>
+    <link rel="stylesheet" href="master.css">
+</head>
+
+<body>
+
+   <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+    </header>
+
+    <!-- Main Homepage Content -->
+    <main>
+
+        <!-- Left Side: Welcome Message -->
+        <section class="home-intro">
+            <p class="small-heading">WELCOME TO APU BASKETBALL CLUB</p>
+
+            <h1>
+                JOIN THE<br>
+                APU<br>
+                BASKETBALL<br>
+                CLUB
+            </h1>
+
+            <h2>START YOUR JOURNEY</h2>
+
+            <p class="intro-text">
+                More than just a game. A place to learn, work as a TEAM
+                 and have some amazing experiences
+                 both on and off the court.
+            </p>
+
+            <a href="register.html" class="join-button">JOIN OUR TEAM</a>
+        </section>
+
+        <!-- Right Side: Basketball Image Slideshow -->
+        <section class="home-card slideshow-card">
+            <p class="card-number">01. BASKETBALL HIGHLIGHTS</p>
+            <h2>INSIDE THE GAME.</h2>
+
+            <div class="slideshow">
+                <img id="slide-image" src="images/basketball1.jpg"
+                     alt="APU Basketball Club highlight image">
+                <button class="slide-button previous" id="previous-slide"
+                        type="button" aria-label="Previous image">&#10094;</button>
+                <button class="slide-button next" id="next-slide"
+                        type="button" aria-label="Next image">&#10095;</button>
+            </div>
+
+            <div class="slide-dots">
+                <button class="dot active-dot" type="button" aria-label="Show image 1"></button>
+                <button class="dot" type="button" aria-label="Show image 2"></button>
+                <button class="dot" type="button" aria-label="Show image 3"></button>
+            </div>
+
+            <p class="slideshow-caption" id="slide-caption">
+                EVERY SHOT STARTS WITH A DREAM
+            </p>
+
+            <a href="About.html" class="learn-button">LEARN MORE ABOUT OUR CLUB &#8594;</a>
+        </section>
+
+    </main>
+
+    <!-- Basketball Video Section -->
+    <section class="video-section">
+        <p class="small-heading">INSIDE THE GAME</p>
+        <h2>EXPERIENCE THE GAME</h2>
+        <p>
+            Take a look at the passion, TEAM spirit and fun that makes basketball such a great game to play.
+        </p>
+
+        <video controls>
+            <source src="basketballmontage.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. ALL RIGHTS RESERVED.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

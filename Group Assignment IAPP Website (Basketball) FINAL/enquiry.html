@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry</title>
+    <link rel="stylesheet" href="enquiry.css">
+    <script src="enquiry.js" defer></script>
+</head>
+<body>
+   <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+    <main>
+        <h1>GOT QUESTIONS?</h1>
+        <h2>GET IN TOUCH WITH US</h2>
+        <p>Have questions about our programs, schedules, or registration? See the <a href="faq.html">FAQ</a>.</p>
+        <form action="#">
+            <fieldset>
+                <legend>1. YOUR DETAILS</legend>
+                <div>
+                    <label for="full_name">Full Name</label><br>
+                    <input id="full_name" name="full_name" type="text" required>
+                </div>
+                <div>
+                    <label for="email">Email Address</label><br>
+                    <input id="email" name="email" type="email" placeholder="e.g. name@example.com" required>
+                </div>
+                <div>
+                    <label for="phone">Phone Number</label><br>
+                    <input id="phone" name="phone" type="tel" placeholder="e.g. 0123456789" pattern="[0-9+]{9,15}" title="9 to 15 digits, e.g. 0123456789 or +60123456789" required>
+                </div>
+                <div>
+                    <label for="subject">Subject of Enquiry</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select Subject of Enquiry</option>
+                        <option value="General">General</option>
+                        <option value="Club Membership and Registration">Club Membership and Registration</option>
+                        <option value="Training Schedules & Locations">Training Schedules &amp; Locations</option>
+                        <option value="Team Tryouts & Events">Team Tryouts &amp; Events</option>
+                        <option value="Volunteering Opportunities">Volunteering Opportunities</option>
+                        <option value="Sponsorships & Partnerships">Sponsorships &amp; Partnerships</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>2. ENQUIRY DETAILS</legend>
+                <div>
+                    <label for="query">Write down details about your queries</label><br>
+                    <textarea id="query" name="query" rows="5" placeholder="How can we help you?" required></textarea>
+                </div>
+            </fieldset>
+            <input id="submit-button" type="submit" value="SUBMIT ENQUIRY">
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+</body>
+</html>

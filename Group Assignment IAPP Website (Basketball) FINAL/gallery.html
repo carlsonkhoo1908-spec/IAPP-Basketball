@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - APU Basketball Club</title>
+    <link rel="stylesheet" href="gallery.css">
+    <script src="gallery.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+
+    <!-- Main Content -->
+    <main class="news-section">
+        <h1 style="font-weight: normal" class="page-title">PHOTO & VIDEO GALLERY</h1>
+        <p class="page-subtitle">Click on any photo or video to view/play it in full size.</p>
+
+        <!-- PHOTO GALLERY -->
+        <h2 class="section-title">📸 Photo Gallery</h2>
+        <section class="news-grid">
+
+            <div class="news-card">
+                <img class="clickable-media" src="Basketball-gorup's image.jpeg" alt="Afternoon Shooting Practice">
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>Afternoon Shooting Practice</h3>
+                    <p>Players focusing on catch-and-shoot form and 3-point accuracy during training.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img class="clickable-media" src="basketball-group's2.jpeg" alt="Inter-Club Friendly Game">
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>Inter-Club Friendly Game</h3>
+                    <p>Full-court scrimmage action from our weekend session.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img class="clickable-media" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=800&auto=format&fit=crop" alt="3-on-3 Winter Clash">
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>3-on-3 Winter Clash</h3>
+                    <p>Highlights from our annual winter tournament at the APU indoor court.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img class="clickable-media" src="https://images.unsplash.com/photo-1519861531473-9200262188bf?q=80&w=800&auto=format&fit=crop" alt="Team Bonding & Warm-Up">
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>Team Bonding & Warm-Up</h3>
+                    <p>Pre-game warm-up drills and team huddle before tip-off.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- VIDEO GALLERY -->
+        <h2 class="section-title">🎬 Video Gallery</h2>
+        <section class="news-grid">
+
+            <!-- Video 1: Local MP4 Video -->
+            <div class="news-card">
+                <div class="video-box"
+                     data-video="basketball-video.mp4"
+                     data-title="Basketball afternoon practical">
+                    <video muted preload="metadata" poster="Basketball-gorup's image.jpeg">
+                        <source src="basketball-video.mp4" type="video/mp4">
+                    </video>
+                    <div class="play-overlay">▶</div>
+                </div>
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>APU Basketball Training Highlights</h3>
+                    <p>Click the video card to open and play with sound and full controls.</p>
+                </div>
+            </div>
+
+            <!-- Video 2: Local MP4 Video -->
+            <div class="news-card">
+                <div class="video-box"
+                     data-video="Teach the basics of BASKETBALL .mp4"
+                     data-title="Teach the basics of BASKETBALL for youth PE 🏀">
+                    <video muted preload="metadata" poster="https://img.youtube.com/vi/tg-w45l2Ib0/hqdefault.jpg">
+                        <source src="Teach the basics of BASKETBALL for youth PE 🏀 [1080p].mp4" type="video/mp4">
+                    </video>
+                    <div class="play-overlay">▶</div>
+                </div>
+                <div class="card-content">
+                    <span class="date">December 8, 2026</span>
+                    <h3>Teach the basics of BASKETBALL for youth PE 🏀</h3>
+                    <p>Here will show you and your class the fundamental basketball basics needed to help with development and understanding of the skills needed to play.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- LIGHTBOX POPUP -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <div class="lightbox-content" id="lightboxContent"></div>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+
+</body>
+</html>

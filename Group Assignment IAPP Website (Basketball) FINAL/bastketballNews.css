@@ -1,0 +1,355 @@
+/* =========================================
+   1. GLOBAL & THEME
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #131515;
+    color: white;
+    font-family: 'Inter', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 18px 5%;
+    border-bottom: 1px solid #34393a;
+    position: relative;
+    z-index: 5;
+}
+
+.site-nav a,
+.dropdown-toggle {
+    color: #f5f6f4;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.nav-centre {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.site-nav a:hover,
+.dropdown-toggle:hover {
+    color: #ff5b00;
+}
+
+.register-link {
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 6px 17px;
+}
+
+.register-link:hover {
+    border-color: #FF6B35;
+}
+
+
+/* Navigation dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    background: none;
+    border: none;
+    padding: 9px 0;
+    cursor: pointer;
+}
+
+.dropdown-toggle span {
+    margin-left: 4px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1e1e1e;
+    min-width: 210px;
+    border: 1px solid #2a2d2e;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a.active {
+    background-color: #2a2d2e;
+    color: #FF6B35;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1e1e1e;
+    min-width: 210px;
+    border: 1px solid #2a2d2e;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: normal;
+}
+
+.dropdown-content a:hover {
+    background-color: #2a2d2e;
+    color: #FF6B35;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Navigation Bar --- */
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 50px;
+    border-bottom: 1px solid #2a2d2e;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.home-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-link img {
+    width: 55px;
+    height: auto;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-link:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.6);
+}
+
+.home-link:hover {
+    color: #FF6B35;
+}
+
+/* --- Main News Container --- */
+.news-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    font-family: 'Alfa Slab One', 'Rockwell', serif;
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+/* --- Hero Section (Big Top News) --- */
+.hero-news {
+    display: flex; /* Puts image and text side-by-side */
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5); /* Fixed invalid box-shadow */
+}
+
+.hero-news img {
+    width: 60%; /* Image takes 60% of space */
+    object-fit: cover;
+}
+
+.hero-content {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40%; /* Text takes 40% of space. (Fixed from 40px) */
+}
+
+.category {
+    color: #FF5B00;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content h2 {
+    font-size: 28px; /* Added 'px' */
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    color: #bbbbbb;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.read-more {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid #FF5B00;
+    padding-bottom: 3px;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.read-more:hover { /* Removed space before :hover */
+    color: #FF5B00;
+}
+
+/* --- News Grid (Small Cards) --- */
+.news-grid {
+    display: grid;
+    /* Fixed the space after 'repeat' */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.news-card {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.5s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.news-card:hover { /* Fixed missing dot and extra space */
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(237, 97, 4, 0.893);
+}
+
+/* Fixed: Target the IMG inside the card, not the card itself */
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.news-card:hover .card-content h3 {
+    color: #FF5B00;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.date {
+    color: #888888;
+    font-size: 12px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.card-content p {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.5; /* Removed 'px' from line-height */
+}
+
+/* --- Footer --- */
+footer {
+    border-top: #2a2d2e 1px solid;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between; /* Pushes text left, hashtags right */
+    align-items: center;
+    font-size: 14px;
+    color: lightgray;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    letter-spacing: 0.8px;
+}
+
+.hashtags {
+    display: flex;
+    gap: 10px;
+}
+
+.hashtags span {
+    border: 1px solid lightgray;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: white;
+}
+
+.btn-primary,
+.btn-secondary,
+nav a {
+    transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}

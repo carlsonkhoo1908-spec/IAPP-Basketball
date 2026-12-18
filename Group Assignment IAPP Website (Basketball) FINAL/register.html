@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+    <main>
+        <h1>JOIN THE APU BASKETBALL CLUB</h1>
+        <h2>START YOUR JOURNEY</h2>
+        <p>Fill out the form to be part of the team!</p>
+        <form action="#">
+            <fieldset>
+                <legend>1. PERSONAL INFORMATION</legend>
+                <div class="name-group">
+                    <label for="first_name">Full Name</label><br>
+                    <input id="first_name" name="first_name" type="text" placeholder="First Name" required> <input id="last_name" name="last_name" type="text" placeholder="Last Name" aria-label="Last Name" required>
+                </div>
+                <div>
+                    <label for="dob">Date of Birth</label><br>
+                    <input id="dob" name="dob" type="date" max="2012-12-31" required>
+                </div>
+                <div>
+                    <label for="gender">Gender</label><br>
+                    <select id="gender" name="gender" required>
+                        <option value="" disabled selected>Select</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>2. ACADEMIC DETAILS</legend>
+                <div>
+                    <label for="student_id">APU Student ID</label><br>
+                    <input id="student_id" name="student_id" type="text" placeholder="e.g. TP123456" pattern="TP\d{6}" title="TP followed by 6 digits, e.g. TP123456" required>
+                </div>
+                <div>
+                    <label for="email">Student Email</label><br>
+                    <input id="email" name="email" type="email" placeholder="e.g. TP123456@mail.apu.edu.my" pattern=".+@mail\.apu\.edu\.my" title="Use your APU student email ending in @mail.apu.edu.my" required>
+                </div>
+                <div>
+                    <label for="intake_code">Intake Code</label><br>
+                    <input id="intake_code" name="intake_code" type="text" placeholder="e.g. 2609 means September 2026" pattern="\d{4}" title="4 digits, e.g. 2609" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>3. SKILL LEVEL</legend>
+                <div>
+                    <label for="skill_level">Basketball Skill Level</label><br>
+                    <select id="skill_level" name="skill_level" required>
+                        <option value="" disabled selected>Select Skill Level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="location">Preferred Practice Location</label><br>
+                    <select id="location" name="location" required>
+                        <option value="" disabled selected>Select Location</option>
+                        <option value="indoors">Indoors</option>
+                        <option value="outdoors">Outdoors</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="medical_consid">Medical Considerations / Allergies</label><br>
+                    <textarea id="medical_consid" name="medical_consid" rows="4"></textarea>
+                </div>
+            </fieldset>
+            <input id="submit-button" type="submit" value="SUBMIT REGISTRATION">
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+    <script src="register.js" defer></script>
+</body>
+</html>

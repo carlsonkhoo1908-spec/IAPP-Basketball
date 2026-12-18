@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Basketball Attire | APU Basketball Club
+  </title>
+  <link href="basketball-guide.css" rel="stylesheet"/>
+ </head>
+ <body>
+<!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+
+  <main class="guide-layout">
+   <!-- Left column: page title and guide content -->
+   <div class="guide-left">
+    <p class="eyebrow">
+     APU Basketball Club / 03
+    </p>
+    <h1>
+     Basketball Attire
+    </h1>
+    <p class="intro">
+     Find comfortable clothing and the right shoes for the court.
+    </p>
+    <h2 class="section-label">
+     Try it yourself
+    </h2>
+    <section class="js-panel" id="attireAdvisor">
+     <h3>
+      What Should I Wear?
+     </h3>
+     <label for="courtType">
+      Playing environment:
+     </label>
+     <select id="courtType" onchange="showAttire()">
+      <option value=""disabled selected>
+       Select an environment
+      </option>
+      <option value="indoor">
+       Indoor court
+      </option>
+      <option value="outdoor">
+       Outdoor court
+      </option>
+      <option value="hot">
+       Hot weather
+      </option>
+     </select>
+     <p id="attireAdvice" role="status">
+      Choose an environment for clothing tips.
+     </p>
+    </section>
+    <section class="js-panel" id="attireQuiz">
+     <h3>
+      Choose the Right Material
+     </h3>
+     <p>
+      Which material is more suitable for breathable basketball clothing?
+     </p>
+     <div class="js-actions">
+      <button onclick="checkMaterial('mesh')" type="button">
+       Polyester mesh
+      </button>
+      <button onclick="checkMaterial('denim')" type="button">
+       Heavy denim
+      </button>
+      <button onclick="checkMaterial('leather')" type="button">
+       Thick leather
+      </button>
+     </div>
+     <p id="materialFeedback" role="status">
+      Choose an answer.
+     </p>
+    </section>
+     <section class="quote-panel">
+     <h2>
+      Gear up.
+      <br/>
+      Game on.
+     </h2>
+     <p>
+      Bring your basketball, suitable shoes and a water bottle before heading to the court.
+     </p>
+    </section>
+        <section class="quote-panel">
+        <h2>
+        Dress to move.
+        </h2>
+        <p>
+        Comfortable clothing and suitable shoes help you focus on the game.
+        </p>
+        </section>
+   </div>
+   <!-- Right column: original page descriptions and images -->
+   <div class="guide-right">
+    <div class="description-heading">
+     <span>
+      THE PLAYER'S GUIDE
+     </span>
+     <h2>
+      Attire — Overview
+     </h2>
+    </div>
+    <p>
+     Basketball players usually wear
+            comfortable clothing that allows
+            them to move easily on the court.
+    </p>
+    <div class="attire-links">
+     <a href="https://www.adidas.com.my/en/basketball-clothing">
+      <img alt="Basketball jerseys and shorts" src="attire.png"/>
+      <span>
+       Explore clothing ↗
+      </span>
+     </a>
+     <img alt="Click either image to explore" class="click-cue" src="click here.png"/>
+     <a href="https://www.adidas.com.my/en/basketball-shoes">
+      <img alt="Basketball shoes" src="shoes.png"/>
+      <span>
+       Explore shoes ↗
+      </span>
+     </a>
+    </div>
+    <h3>
+     1. Clothing Materials
+    </h3>
+    <p>
+     Basketball clothing is commonly
+            made from lightweight materials
+            such as polyester and mesh.
+    </p>
+    <p>
+     These materials are breathable
+            and help players stay comfortable
+            during games and training.
+    </p>
+    <h3>
+     2. Movement and Comfort
+    </h3>
+    <p>
+     Basketball clothing should allow
+            players to move freely when
+            running, jumping and shooting.
+    </p>
+    <p>
+     Sweat-wicking materials help
+            players stay dry and comfortable
+            while playing basketball.
+    </p>
+    <div class="page-links">
+     <a href="equipment.html">
+      Previous: Equipment
+     </a>
+     <a href="training.html">
+      Next: Training Guide
+     </a>
+    </div>
+   </div>
+  </main>
+  <div class="page-tools">
+   <button id="backToTop" onclick="goToTop()" type="button">
+    Back to top ↑
+   </button>
+  </div>
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>

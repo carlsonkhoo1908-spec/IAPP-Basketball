@@ -1,0 +1,427 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+
+/* --- General Styles --- */
+body {
+    background-color: #131515;
+    color: white;
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Navigation bar */
+
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 18px 5%;
+    border-bottom: 1px solid #34393a;
+    position: relative;
+    z-index: 5;
+}
+
+.site-nav a,
+.dropdown-toggle {
+    color: #f5f6f4;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.nav-centre {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.site-nav a:hover,
+.dropdown-toggle:hover {
+    color: #ff5b00;
+}
+
+.register-link {
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 6px 17px;
+}
+
+.register-link:hover {
+    border-color: #FF6B35;
+}
+
+
+/* Navigation dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    background: none;
+    border: none;
+    padding: 9px 0;
+    cursor: pointer;
+}
+
+.dropdown-toggle span {
+    margin-left: 4px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1e1e1e;
+    min-width: 210px;
+    border: 1px solid #2a2d2e;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a.active {
+    background-color: #2a2d2e;
+    color: #FF6B35;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* --- Main Committee Section --- */
+.committee-main {
+    display: block;
+    padding: 45px 50px;
+}
+
+/* --- Page Heading --- */
+.committee-heading {
+    margin-bottom: 30px;
+}
+
+.small-heading {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.committee-heading h1 {
+    font-family: 'Alfa Slab One', 'Rockwell', serif;
+    font-size: 55px;
+    line-height: 1.2;
+    font-weight: normal;
+    margin: 0;
+}
+
+.committee-heading h1 span {
+    color: #FF5B00;
+}
+
+.heading-description {
+    color: lightgray;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* --- Committee Notice --- */
+.committee-notice {
+    background-color: #222526;
+    border-left: 4px solid #FF5B00;
+    padding: 16px 20px;
+    margin-bottom: 35px;
+}
+
+.committee-notice p {
+    color: lightgray;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.committee-notice strong {
+    color: #FF5B00;
+}
+
+/* --- Committee Card Layout --- */
+.committee-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* --- Flash Card Container --- */
+.flip-card {
+    background-color: transparent;
+    height: 260px;
+    perspective: 1000px;
+    cursor: pointer;
+    outline: none;
+}
+
+/* --- Inner Card Animation --- */
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s;
+    transform-style: preserve-3d;
+}
+
+/* Flip when clicked */
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Keyboard focus */
+.flip-card:focus-visible .flip-card-inner {
+    outline: 3px solid #FF5B00;
+    outline-offset: 4px;
+    border-radius: 10px;
+}
+
+/* --- Front and Back Card Design --- */
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 1px solid #414546;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* --- Front of Card --- */
+.flip-card-front {
+    background-color: #222526;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.flip-card:hover .flip-card-front {
+    border-color: #FF5B00;
+    box-shadow: 0 0 12px rgba(255, 91, 0, 0.2);
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.flip-card-front h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    margin: 0 0 12px 0;
+    letter-spacing: 1px;
+}
+
+.flip-card-front p {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* --- Back of Card --- */
+.flip-card-back {
+    background-color: #292d2e;
+    border: 1.5px solid #FF5B00;
+    transform: rotateY(180deg);
+}
+
+.back-label {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin: 0 0 12px 0;
+}
+
+.flip-card-back h2 {
+    font-family: 'Alfa Slab One', serif;
+    font-size: 25px;
+    margin: 0 0 5px 0;
+}
+
+.flip-card-back h3 {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin: 0 0 12px 0;
+}
+
+.flip-card-back p:not(.back-label) {
+    color: lightgray;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.flip-card-back span {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* --- Bottom Message --- */
+.committee-bottom {
+    text-align: center;
+    margin-top: 55px;
+    padding: 30px;
+    background-color: #222526;
+    border-radius: 10px;
+}
+
+.committee-bottom h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 30px;
+    color: #FF5B00;
+    margin: 0 0 10px 0;
+}
+
+.committee-bottom p {
+    color: lightgray;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* --- Footer --- */
+footer {
+    border-top: 1px solid #343738;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    color: lightgray;
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.8px;
+}
+
+.hashtags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.hashtags span {
+    border: 1px solid #555;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: white;
+}
+
+/* --- Tablet Screen --- */
+@media (max-width: 1000px) {
+
+    .committee-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* --- Mobile Screen --- */
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    nav li.logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav li.nav-register {
+        margin-left: 0;
+    }
+
+    .committee-main {
+        padding: 30px 20px;
+    }
+
+    .committee-heading h1 {
+        font-size: 36px;
+    }
+
+    .committee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flip-card {
+        height: 250px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hashtags {
+        justify-content: center;
+    }
+
+}
+
+.home-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-link img {
+    width: 55px;
+    height: auto;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-link:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.6);
+}
+
+.home-link:hover {
+    color: #FF6B35;
+}

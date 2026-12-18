@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+    <script src="feedback.js" defer></script>
+</head>
+<body>
+   <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+    <main>
+        <h1>SHARE YOUR EXPERIENCE</h1>
+        <h2>HELP US IMPROVE</h2>
+        <p>Tell us how your session went so we can keep making the club better.</p>
+        <form action="#">
+            <fieldset>
+                <legend>1. YOUR DETAILS</legend>
+                <div>
+                    <label for="full_name">Full Name (optional)</label><br>
+                    <input id="full_name" name="full_name" type="text">
+                </div>
+                <div>
+                    <label for="programme">Session / Event</label><br>
+                    <select id="programme" name="programme" required>
+                        <option value="" disabled selected>Select Session</option>
+                        <option value="training">Training</option>
+                        <option value="friendly">Friendly / Match</option>
+                        <option value="tryouts">Tryouts</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>2. RATING &amp; RECOMMEND</legend>
+                <div>
+                    <label for="rating">Overall Rating</label><br>
+                    <select id="rating" name="rating" required>
+                        <option value="" disabled selected>Select Rating</option>
+                        <option value="5">5 - Awesome</option>
+                        <option value="4">4 - Good</option>
+                        <option value="3">3 - Okay</option>
+                        <option value="2">2 - Could be better</option>
+                        <option value="1">1 - Not great</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="recommend">Would you recommend us?</label><br>
+                    <select id="recommend" name="recommend" required>
+                        <option value="" disabled selected>Select Option</option>
+                        <option value="Yes">Yes, definitely</option>
+                        <option value="Maybe">Maybe</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>3. COMMENTS &amp; SUGGESTIONS</legend>
+                <div>
+                    <label for="comments">Anything you want to share?</label><br>
+                    <textarea id="comments" name="comments" rows="5" placeholder="Highlights, court vibes, ideas for next time..."></textarea>
+                </div>
+            </fieldset>
+            <input id="submit-button" type="submit" value="SUBMIT FEEDBACK">
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+</body>
+</html>

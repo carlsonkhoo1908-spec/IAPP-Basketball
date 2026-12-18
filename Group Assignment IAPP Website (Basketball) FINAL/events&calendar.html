@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="events&calendar.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events&Calendar page</title>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav class="site-nav">
+
+    <a class="home-link" href="Homepage.html">
+    <img src="basketball logo.png" alt="APU Basketball Logo">
+    <span>Home</span>
+</a>
+
+    <div class="nav-centre">
+
+        <a href="About.html">About Us</a>
+
+        <div class="dropdown">
+                <button class="dropdown-toggle" type="button">
+                    Events ▾
+                </button>
+
+                <div class="dropdown-content" id="guide-menu">
+                    <a href="events&calendar.html">Events & Calendar</a>
+                    <a href="basketballNews.html">News</a>
+                    <a href="Trainingschedule.html">Training Schedule</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+            </div>
+            
+        <a href="committee.html">Committee</a>
+
+        <div class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+                Basketball Guide ▾
+            </button>
+
+            <div class="dropdown-content" id="guide-menu">
+                <a href="rules.html">Rules</a>
+                <a href="equipment.html">Equipment</a>
+                <a href="attire.html">Attire</a>
+                <a href="training.html">Training</a>
+            </div>
+        </div>
+        <a href="faq.html">FAQ</a>
+
+    </div>
+
+    <a class="register-link" href="register.html">
+        Register Now
+    </a>
+
+</nav>
+    <!-- Main Two-Column Layout -->
+    <main>
+        <!-- Left Column: Upcoming Events -->
+        <section class="events-section">
+            <h1>UPCOMING EVENTS</h1>
+            <p class="page-subtitle">Join our upcoming tournaments and weekly club sessions at APU.</p>
+            <br>
+            
+            <div class="events-list">
+                <!-- Event 1 -->
+<div class="event-card" data-event-date="2026-12-12" data-event-tag="3x3">
+    <div class="event-details">
+        <h2>3-ON-3 WINTER CLASH</h2>
+        <p class="event-meta">DECEMBER 12, 2026 &nbsp;&bull;&nbsp; 2:00 PM</p>
+        <p class="event-desc">Register your squad for our annual winter tournament!</p>
+    </div>
+    <div class="event-action">
+        <span class="event-location">APU Indoor Court</span>
+        <a href="register.html" class="register-btn">REGISTER</a>
+    </div>
+</div>
+
+<!-- Event 2 -->
+<div class="event-card" data-event-date="2026-12-19" data-event-tag="CAMP">
+    <div class="event-details">
+        <h2>ELITE CAMP WEEKEND</h2>
+        <p class="event-meta">DECEMBER 19, 2026 &nbsp;&bull;&nbsp; 9:00 AM</p>
+        <p class="event-desc">High-intensity training with guest coaches</p>
+    </div>
+    <div class="event-action">
+        <span class="event-location">Main Arena</span>
+        <a href="register.html" class="register-btn">REGISTER</a>
+    </div>
+</div>
+
+<!-- Event 3 -->
+<div class="event-card" data-event-date="2026-12-23" data-event-tag="ALUMNI">
+    <div class="event-details">
+        <h2>ALUMNI CHARITY GAME</h2>
+        <p class="event-meta">DECEMBER 23, 2026 &nbsp;&bull;&nbsp; 6:00 PM</p>
+        <p class="event-desc">Watch the legends return to the court!</p>
+    </div>
+    <div class="event-action">
+        <span class="event-location">Main Arena</span>
+        <a href="register.html" class="register-btn">REGISTER</a>
+    </div>
+</div>
+        </section>
+
+        <!-- Right Column: Calendar Box (Styled like the <form> container in register.css) -->
+        <section class="calendar-box">
+            <h2>CALENDAR</h2>
+
+            <div class="calendar-controls">
+                <button id="prevMonth" class="month-btn" aria-label="Previous Month">&lt;</button>
+                <h3 id="monthYearDisplay">DECEMBER 2026</h3>
+                <button id="nextMonth" class="month-btn" aria-label="Next Month">&gt;</button>
+            </div>
+
+            <div class="calendar-weekdays">
+                <span>Sun</span>
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+            </div>
+
+            <!-- Days populated by events.js -->
+            <div id="calendarGrid" class="calendar-grid"></div>
+        </section>
+    </main>
+
+    <!-- Exact Footer from register.html -->
+    <footer>
+        <p>© 2026 APU BASKETBALL CLUB. All rights reserved.</p>
+        <div class="hashtags">
+            <span>#HARDWORK</span>
+            <span>#DEDICATION</span>
+            <span>#SUCCESS</span>
+            <span>#CHAMPIONS</span>
+        </div>
+    </footer>
+    <script src="events&calendar.js"></script>
+</body>
+</html>

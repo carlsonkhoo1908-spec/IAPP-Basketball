@@ -1,0 +1,454 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+/* --- General Website Styles --- */
+body {
+    background-color: #131515;
+    color: white;
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Navigation bar */
+
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 18px 5%;
+    border-bottom: 1px solid #34393a;
+    position: relative;
+    z-index: 5;
+}
+
+.site-nav a,
+.dropdown-toggle {
+    color: #f5f6f4;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.nav-centre {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.site-nav a:hover,
+.dropdown-toggle:hover {
+    color: #ff5b00;
+}
+
+.register-link {
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 6px 17px;
+}
+
+.register-link:hover {
+    border-color: #FF6B35;
+}
+
+
+/* Navigation dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    background: none;
+    border: none;
+    padding: 9px 0;
+    cursor: pointer;
+}
+
+.dropdown-toggle span {
+    margin-left: 4px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #1e1e1e;
+    min-width: 210px;
+    border: 1px solid #2a2d2e;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a.active {
+    background-color: #2a2d2e;
+    color: #FF6B35;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* --- Main Homepage Layout --- */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 40px;
+    padding: 45px;
+    align-items: center;
+}
+
+/* --- Left Side: Introduction --- */
+.home-intro {
+    padding: 15px 0;
+}
+
+.small-heading {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.home-intro h1 {
+    font-family: 'Alfa Slab One', 'Rockwell', serif;
+    font-size: 53px;
+    line-height: 1.12;
+    margin: 0 0 45px 0;
+    font-weight: normal;
+}
+
+.home-intro h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.intro-text {
+    color: #a9a9a9;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+/* --- Join Button --- */
+.join-button {
+    display: inline-block;
+    background-color: #FF5B00;
+    color: white;
+    text-decoration: none;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 12px 25px;
+    border-radius: 50px;
+    transition: 0.2s;
+}
+
+.join-button:hover {
+    background-color: white;
+    color: #131515;
+}
+
+/* --- Right Side: Information Card --- */
+.home-card {
+    background-color: #222526;
+    border: 1.5px solid #343738;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.card-number {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    margin-bottom: 15px;
+}
+
+.home-card h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32px;
+    margin: 0 0 15px 0;
+}
+
+.home-card > p:not(.card-number) {
+    color: lightgray;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card-divider {
+    border-top: 1px solid #414546;
+    margin: 25px 0;
+}
+
+/* --- Club Values --- */
+.club-values {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.club-values h3 {
+    color: #FF5B00;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px;
+    margin: 0 0 3px 0;
+}
+
+.club-values p {
+    color: lightgray;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* --- Learn More Button --- */
+.learn-button {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+.learn-button:hover {
+    color: #FF5B00;
+}
+
+/* --- Basketball Video Section --- */
+.video-section {
+    text-align: center;
+    padding: 55px 30px;
+    background-color: #1b1e1f;
+}
+
+.video-section h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.video-section > p:not(.small-heading) {
+    color: lightgray;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 750px;
+    border: 2px solid #FF5B00;
+    border-radius: 10px;
+}
+
+/* --- Footer --- */
+footer {
+    border-top: 1px solid #343738;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    color: lightgray;
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.8px;
+}
+
+.hashtags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.hashtags span {
+    border: 1px solid #555;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: white;
+}
+
+/* --- Mobile Responsive Design --- */
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        padding: 18px 15px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav li:last-child {
+        margin-left: 0;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+        gap: 30px;
+    }
+
+    .home-intro h1 {
+        font-size: 40px;
+    }
+
+    .home-card {
+        padding: 25px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hashtags {
+        justify-content: center;
+    }
+}
+
+
+/* --- Homepage Image Slideshow --- */
+.slideshow-card h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32px;
+    margin: 0 0 18px 0;
+}
+
+.slideshow {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background-color: #131515;
+    border: 1px solid #414546;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    animation: slideFade 0.7s;
+}
+
+@keyframes slideFade {
+    from { opacity: 0.45; }
+    to { opacity: 1; }
+}
+
+.slide-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 20px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.slide-button:hover {
+    background-color: #FF5B00;
+}
+
+.previous { left: 12px; }
+.next { right: 12px; }
+
+.slide-dots {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background-color: #777;
+    cursor: pointer;
+    padding: 0;
+}
+
+.dot.active-dot {
+    background-color: #FF5B00;
+}
+
+.slideshow-caption {
+    color: lightgray;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 12px 0 0;
+}
+
+@media (max-width: 768px) {
+    .slideshow {
+        height: 230px;
+    }
+}
+
+.home-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-link img {
+    width: 55px;
+    height: auto;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-link:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.6);
+}
+
+.home-link:hover {
+    color: #FF6B35;
+}
+
+
